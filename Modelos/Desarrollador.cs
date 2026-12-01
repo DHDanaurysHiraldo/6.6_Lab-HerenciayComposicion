@@ -8,4 +8,10 @@ internal class Desarrollador : Empleado
     {
         LenguajePrincipal = lenguajePrincipal;
     }
+
+    public override string ObtenerDetalle()
+    {
+        return $"{base.ObtenerDetalle()} | Lenguaje: {LenguajePrincipal}";
+    }
+
 }

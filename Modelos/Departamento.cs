@@ -5,6 +5,11 @@ internal class Departamento
     public string Nombre { get; private set; }
     private readonly List<Empleado> _empleados;
 
+    public Departamento(string nombre)
+    {
+        Nombre = nombre;
+        _empleados = new List<Empleado>();
+    }
 
     public void Agregar(Empleado empleado)
     {
@@ -13,7 +18,10 @@ internal class Departamento
 
         _empleados.Add(empleado);
     }
-  
+
+    public IReadOnlyList<Empleado> ObtenerEmpleados()
+    {
+        return _empleados.AsReadOnly();
+    }
+
 }
-
-

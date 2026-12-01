@@ -1,14 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace _6_6_Lab_HerenciayComposicion.Modelos;
 
-namespace _6_6_Lab_HerenciayComposicion.Modelos
+internal class Empleado
 {
-    internal class Empleado
-    {
-        private string Id {  get; set; }
-        private string Nombre { get; set; }
-        private string SalarioBase { get; set; }
+    public string Id { get; }
+    public string Nombre { get; private set; }
+    public decimal SalarioBase { get; private set; }
 
+    public Empleado(string id, string nombre, decimal salarioBase)
+    {
+        Id = id;
+        Nombre = nombre;
+        SalarioBase = salarioBase;
     }
+
+    public virtual string ObtenerDetalle()
+    {
+        return $"{Id} | {Nombre} | RD$ {SalarioBase:N2}";
+    }
+
+
+
 }
