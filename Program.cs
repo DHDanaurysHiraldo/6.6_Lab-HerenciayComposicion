@@ -15,9 +15,11 @@ internal class Program
         departamento.Agregar(desarrolladorCsharp);
         departamento.Agregar(desarrolladorJava);
 
+
+        Console.WriteLine(" - - - 6.6 Laboratorio Herencia y Composición - - - ");
         Console.WriteLine($"Nombre del Departamento: {departamento.Nombre}");
         Console.WriteLine($"No. de empleados: {departamento.ObtenerEmpleados().Count}");
-
+        Console.WriteLine();
         foreach (var empleados in departamento.ObtenerEmpleados())
         {
             Console.WriteLine(empleados.ObtenerDetalle()); 
